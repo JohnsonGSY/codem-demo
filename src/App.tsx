@@ -66,8 +66,8 @@ function Arrow({ left = false }: { left?: boolean }) {
 }
 
 function Logo({ inverse = false }: { inverse?: boolean }) {
-  // BUG-02: 页头 logo 被错误地横向拉伸
-  return <a className={`brand ${inverse ? "inverse" : ""}`} href="#top" aria-label="飞书 CodeM 首页"><img src={asset("/codem/header-logo.png")} alt="飞书 CodeM" style={{ transform: "scaleX(1.83)", transformOrigin: "left center" }} /></a>;
+  // BUG-02: 保持 logo 官方素材原始宽高比，不再横向拉伸
+  return <a className={`brand ${inverse ? "inverse" : ""}`} href="#top" aria-label="飞书 CodeM 首页"><img src={asset("/codem/header-logo.png")} alt="飞书 CodeM" /></a>;
 }
 
 export default function Home() {
